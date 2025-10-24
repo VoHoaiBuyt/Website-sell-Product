@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.A{
+    text-decoration: none;
+    font-family: "open Sans",sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    color: var(--Black-color-100);
+}
+.A2{
+    text-decoration: none;
+    font-family: "Open Sans",sans-serif;
+    font-weight: normal;
+    font-size: 14px;
+}
+.Headline1{
+    font-family: "Roboto",sans-serif;
+    font-weight: 500;
+    font-size: 67px;
+}
+.Headline2{
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+}
+.Headline6{
+    font-family: "Open Sans",sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+.headline3{
+    font-family: "Roboto",sans-serif;
+    font-weight: 500;
+    font-size: 37px;
+}
+.Headline4{
+    font-family: "Roboto",sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+}
+.Headline5{
+    font-family: "Open Sans",sans-serif;
+    font-weight: 500;
+    font-size: 21px;
+}
+.Body{
+    font-family: "Roboto",sans-serif;
+    font-size: 74px;
+    font-weight: 300;
+}
+.Body2{
+    font-family: "Roboto",sans-serif;
+    font-size: 34px;
+    font-weight: 300;
+}
+.Span{
+    font-family: "Open Sans",sans-serif;
+    font-size: 16px;
+    font-weight:500;
+}
+.Span_2{
+    font-family: "Open Sans",sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+.Span_3{
+    font-family: "Open Sans",sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+}
+.Button{
+    font-family: "Roboto",sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+}
+.Button-large{
+    font-family: "Roboto",sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+}
+.Button-small{
+    font-family: "Open Sans",sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+}
+.Input-text{
+    font-family: "Open Sans",sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+}
+.subtitle{
+    font-family: "Roboto",sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+}
